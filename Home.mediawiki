@@ -11,11 +11,13 @@
 The Hardware Fault Management subproject’s goal is to address the Large scale data center pain-points in managing hardware faults effectively.
 
 Objective of the subproject: to define hardware fault management solution such that it:
+
 * Minimizes performance degradation
 * Reduces No Trouble Found (NTF) in RMA
 * Scales the solution across heterogeneous fleet
 
 Activities of the sub-project include:
+
 * Develop running list of pain-points related to HW fault handling in the fleet 
 * Develop hardware fault management solution best practices to address the above pain-points
 * Hardware Error reporting format Standardization
@@ -26,7 +28,8 @@ Activities of the sub-project include:
 
 == Sub-Project Leadership ==
 
-* [mailto:ramab@microsoft.com Rama Bhimanadhuni] (Microsoft), [mailto:yogesh.varma@ocproject.net Yogesh Varma] (Intel)
+* [mailto:ramab@microsoft.com Rama Bhimanadhuni] (Microsoft)
+* [mailto:yogesh.varma@ocproject.net Yogesh Varma] (Intel)
 
 == Get Involved ==
 
@@ -36,7 +39,11 @@ Please join HWFM meeting from your computer, tablet or smartphone. https://openc
 
 === Mailing List ===
 
-Participate in the discussion, mailing list: OCP-HWFaultMgt@OCP-All.groups.io [https://ocp-all.groups.io/g/OCP-HWFaultMgt/ Mailing List Info]
+Participate in the discussion, mailing list:
+* [https://ocp-all.groups.io/g/OCP-HWFaultMgt/]
+* Post: [OCP-HWFaultMgt@OCP-All.groups.io]
+* Subscribe: [OCP-HWFaultMgt+subscribe@OCP-All.groups.io]
+* Unsubscribe: [OCP-HWFaultMgt+unsubscribe@OCP-All.groups.io]
 
 === Review and provide Feedback ===
 
