@@ -1,0 +1,149 @@
+== Welcome ==
+
+:Welcome to the OCP '''Hardware Fault Management''' Sub-project. This is a sub-project of the [https://www.opencompute.org/projects/hardware-management OCP Hardware Management Project]
+
+:This Project is open to the public and we welcome all those who would like to be involved.
+
+:'''Disclaimer''': Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+
+== Project Overview ==
+
+The Hardware Fault Management subproject’s goal is to address the Large scale data center pain-points in managing hardware faults effectively.
+
+Objective of the subproject: to define hardware fault management solution such that it:
+* Minimizes performance degradation
+* Reduces No Trouble Found (NTF) in RMA
+* Scales the solution across heterogeneous fleet
+
+Activities of the sub-project include:
+* Develop running list of pain-points related to HW fault handling in the fleet 
+* Develop hardware fault management solution best practices to address the above pain-points
+* Hardware Error reporting format Standardization
+* Define hardware error classification
+* OCP Fault Management Infrastructure Proposal
+* Standardizing system behavior under hardware failures (future topic)
+* Provide reference and guidance on system hardware failure management (future topic)
+
+== Sub-Project Leadership ==
+
+* [mailto:ramab@microsoft.com Rama Bhimanadhuni] (Microsoft), [mailto:yogesh.varma@ocproject.net Yogesh Varma] (Intel)
+
+== Get Involved ==
+
+=== Subproject Meets every Friday from 2-3pm PT ===
+
+Please join HWFM meeting from your computer, tablet or smartphone. https://opencompute-org.zoom.us/j/88981755966?pwd=UlN1ZzU3NzV5MU00UjE5Vi8xZUF6Zz09
+
+=== Mailing List ===
+
+Participate in the discussion, mailing list: OCP-HWFaultMgt@OCP-All.groups.io [https://ocp-all.groups.io/g/OCP-HWFaultMgt/ Mailing List Info]
+
+=== Review and provide Feedback ===
+
+* Provide feedback and comments to working documents - [https://drive.google.com/drive/folders/1tOtsUfol8g6DKpWOhKyyT_wdKlaE6XH_?usp=sharing Link to In-progress Documents Folder]
+
+== Links to Documents ==
+
+=== [https://drive.google.com/drive/folders/1tOtsUfol8g6DKpWOhKyyT_wdKlaE6XH_?usp=sharing Work_in_Progress_Documents Folder]: ===
+
+* Running list of pain-points related to HW fault handling: [https://drive.google.com/file/d/1zrML07aKGBALBFzClBaM3pZMRZ_K-65r/view?usp=sharing OCP-PainpointList]
+* Hardware fault management solution best practices to address the above pain-points: [https://drive.google.com/file/d/1SquZ9DS-BtJ7PnPfth1JtbvMUagNeozF/view?usp=sharing OCP-BestPractice]
+* Hardware Error reporting format Standardization: [https://docs.google.com/document/d/1JuxxsrUb5K4JkTxOLTk04fHF1IX_Lauy/edit HW error reporting format]
+* Hardware error classification: [https://docs.google.com/document/d/1xQzeYlesh6SV57EA_yxKI30w8H-6Je7B/edit HW Error Classification]
+* OCP Fault Management Infrastructure Proposal : [https://drive.google.com/file/d/1A9Qc7hB3THw0wiEK_dbXYj85_NOJWrb5/view?usp=sharing OCP Fault Management Infrastructure Proposal]
+
+* [https://drive.google.com/drive/folders/1Lw7IuM0HHD7F_xAUBZ33GuK0PHW2wMeG?usp=sharing Completed Versions of WIP Documents Folder]
+* [https://drive.google.com/drive/folders/1RLewtetXMHJTPyYCFvoECftaPX0-v-q7?usp=sharing  Published Documents Folder]
+
+=== Presentations & Other Documents ===
+
+OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
+
+# OCP2021 Global Summit: [https://www.youtube.com/watch?v=15yhpo2r7u8 OCP HW Fault Management Sub-project Status Update]
+# OCP2020 Tech Week - Lighting Talk: [https://2020ocptechweek.fnvirtual.app/a/event/863 OCP HW Fault Management Sub-project Update]
+# OCP2020 Global Virtual Summit presentation: [https://onlinexperiences.com/Launch/Event.htm?ShowKey=86206&DisplayItem=E369254 Overview of HW Fault Management Sub-project]
+# OCP2019 Regional Summit: [https://www.youtube.com/watch?v=jBwIBD6izBs Platform Hardware Error Handling Requirements for Large Scale Data Center]
+# OCP2019 Global Summit: [http://www.youtube.com/watch?v=hSHiN4XEJxc Minimizing the performance penalty associated with SMM based hardware error handling solution]
+# DMTF/Redfish Hardware Error Reporting Standardization Proposal : [https://docs.google.com/presentation/d/1QTWlN1xTJ2sPFMkizPF_P3PNDxqj1Smm/edit?usp=sharing&ouid=105588765119189812335&rtpof=true&sd=true Hardware Error Reporting Standardization for cloud-scale and Edge Infrastructure presented at OCP2021]
+
+== Past Meeting Recordings == 
+
+* [https://opencompute-org.zoom.us/rec/share/cqgFugxOuGvo4aOGHSWVNFoSKmfrCVIOglw0NY5TIePKR8Pu2J323WByYBNlm34k.gAy0sAorq-cQiW3j?pwd=qiOy76WL1WKVNaQqme0sactqYsLb5k0i Jan 19, 2024]
+* [https://opencompute-org.zoom.us/rec/share/k__412HosoMdMr2-O96z2CdwvaYDALFc8LNng5_UXfd8C3JP5Ac0bbvSxaohHru_.hLG3163-mZumnQY6?pwd=r5UlqDC8L2dMcP9hprr81Hl16LrCX1qT Jan 12, 2024]
+* [https://opencompute-org.zoom.us/rec/share/xGDc8voOeZSj-rYupys5rp7GbRxKL42UNUwUq4p0nibbDRBuEKeMNaBY1ynsaQM.qDmF5jvrSaXyJSLO?pwd=YN12Q4-VIiIZdJfPjqXyzR--dpuBE4f7 Jan 5, 2024]
+* [https://opencompute-org.zoom.us/rec/share/KXWTcgc3aPBrhV-ppyDB-rHCDNe4CSeTqfiQxYjX5mzhU5MKzw6UXyZe17HhiZmU.PIPYj3xumHtjM4VB?pwd=efYc5TqsKafTFpN-TiomtolkiTW-YvUX Dec 15, 2023]
+* [https://opencompute-org.zoom.us/rec/share/YgTR_Fwmdi-WHjXDwBzWIGfuaesdtHiQ27XBGJZQLMQ00DQZ4kzQ02CKbtXWQ65O.mLHplVuAYq_aFy_b?pwd=mBP4bc1nGycXFM7ivdHHDZgi2oQ9Ge66 Dec 8, 2023]
+* [https://opencompute-org.zoom.us/rec/share/2o5X7PnxGZf0R1JTQL5SxLrj27DeOAb9Lt_PGU7UvUgQcytVAgHEzwvcjN2Tb0JP.7Ko_hPwEBigVTLMC?pwd=6ZECdbN-1nOVtrkgPSbfV_meDdU9cAcu Dec 1, 2023]
+* [https://opencompute-org.zoom.us/rec/share/GNd_LZnPYuZ8OTNtnggUisaErgWMh0VKIVMCvKeQNfcPdmWsiWr3Nr9tAqMChufY.Ck5s1qqzB9SjwpOS?pwd=kZ9iw4Oa0aVOLQL6j3peEt3QhEtF6J_R Nov 17, 2023]
+* [https://opencompute-org.zoom.us/rec/share/5xafLUoClZHwy3mwi4msgDqi1CFZUvpXa7fKuYAo8vwhxgXpaJEfQPAEQClDPsx2.JrFqmAbvoGjzQJlQ?pwd=5G9b0PngRdU4bUpL7KwyHkF877Z6Q-bV Nov 10, 2023]
+* [https://opencompute-org.zoom.us/rec/share/qYW2y-aCPaY8MFiqDEa_4pcjNpKBrL2RIqrj0gbCkBfRnqsXScq4uMgYIQt9FVFB.u76-Ncg0Rnkm3q8G?pwd=1dswpp9Es7qw0SJ-SHbRzEQutBMJIAml Nov 3, 2023]
+* [https://opencompute-org.zoom.us/rec/share/q4_1g_TuMBrDYiZWKxhDGAvYhfqyLN9nnfBBFzxgUIvHqxylYIaYb5sSAVKywRL1.DfdHYOXZ9AawAfTu?pwd=6VuV1M4XJSsFENOyoUnbi4kAwlmhkfVd Oct 27, 2023]
+* [https://opencompute-org.zoom.us/rec/share/fLcRlNuem2lMJwiDZIbYnylZo11QzPvGOV0Ly0EAikP7yI7XxpKg8apAJhzdyFl9.pHghjvolXYg7Lz8X?pwd=4ECiBuu82tOFIMbWBB-zikdygy9Syh0k Oct 6, 2023]
+* [https://opencompute-org.zoom.us/rec/share/v9Fam-pjHvg304wyQHrwTj4mR4TTO_Lxj0CWfsIVSbl_rznsOif2jrOUkwWPj70v.cOd-VGkoBHZfMb54?pwd=LchBSn20c0uTaAh7xqmimW6rZ3TcW_xl Sep 29, 2023]
+* [https://opencompute-org.zoom.us/rec/share/DRSvMqhb-ZipCqYlqHIW1yhdjzqs3J-sGtwcVYojHfTXBjDlmHPnb_wTtY40f2I.5uXP4QwQ7EF2dPlh?pwd=RG5i1DaEcd9g23ZYKLlyYmUetccrfkzg Sep 22, 2023]
+* [https://opencompute-org.zoom.us/rec/share/1YKQwpHmd6XnLU4oWNatOAyz-e9LlMbYKeMj97zKuptj8S1eN7rIx4ofTxrX5E2e.c_GbKz2qFto-pjZw?pwd=amjhs879n3tuSc-Ivc8GuIgTxLvyN9cz Sep 15, 2023]
+* [https://opencompute-org.zoom.us/rec/share/fvVTmGzomtAJPX3-tqZDGb2V7EiPu6JKDwbTsJItqdNIfAN24b_VZt86bPIDb7Kn.rkulHYeP9qgs4IMc?pwd=ACiI8jmHzKiVvUCl0NucMk-lzNwxJA68 Sep 8, 2023]
+* [https://opencompute-org.zoom.us/rec/share/kfc7T2_3x_1n6_3z2eXBTZJD6cy1E8puV24MPf02UdNaQdsXU0sL53PeOvOBevRY.TTCvmgdLaGYgkRD4?pwd=W2zG5tsoLrMylzEBgxPgz5ddr6N8OhjC August 25, 2023]
+* [https://www.youtube.com/watch?v=Cid1OZOjXks August 18, 2023]
+* [https://www.youtube.com/watch?v=l2LzJSzVyvE August 11, 2023]
+* [https://www.youtube.com/watch?v=l4b9brgBbKo August 4, 2023]
+* [https://www.youtube.com/watch?v=trZ0sI0Vu8s July 28, 2023]
+* [https://www.youtube.com/watch?v=PI-OZkDGUq4 July 14, 2023]
+* [https://www.youtube.com/watch?v=6rFeFjHMzBw July 7, 2023]
+* [https://www.youtube.com/watch?v=M6KhSQCq7RA June 30, 2023]
+* [https://www.youtube.com/watch?v=2_ZlDNdOWEo May 19, 2023]
+* [https://www.youtube.com/watch?v=jW2KJX22SBo May 12, 2023]
+* [https://www.youtube.com/watch?v=_0j2_q2EPVo April 14, 2023]
+* [https://www.youtube.com/watch?v=FQCWOAxMq48 March 31, 2023]
+* [https://www.youtube.com/watch?v=18C_pJj1Onk March 24, 2023]
+* [https://www.youtube.com/watch?v=9Mgwa3-1yb0 March 3, 2023]
+* [https://www.youtube.com/watch?v=1I4Yc9KCauw February 24, 2023]
+* [https://www.youtube.com/watch?v=iAY1R3XrRug February 10, 2023]
+* [https://www.youtube.com/watch?v=vKA4nRzhJ18 February 3, 2023]
+* [https://www.youtube.com/watch?v=aCG6fmTjfSc Jan 27, 2023]
+* [https://www.youtube.com/watch?v=4QAL5bsHdMM Jan 20, 2023]
+* [https://www.youtube.com/watch?v=tU7xwcxoCN0 Jan 13, 2023]
+* January 6, 2023 - No Recording
+* December 23, 2022 - No Recording
+* [https://www.youtube.com/watch?v=DHJUpGXCtWI December 16th, 2022]
+* [https://www.youtube.com/watch?v=jf8HBsof36k December 9th, 2022]
+* [https://www.youtube.com/watch?v=LVcjJ5EgEys December 2nd, 2022]
+* [https://www.youtube.com/watch?v=iit_wasD2XA November 18th, 2022]
+* [https://www.youtube.com/watch?v=YeNfpVgZyTc November 4th, 2022]
+* [https://www.youtube.com/watch?v=MPbY9-Gtbik October 14th, 2022]
+* [https://www.youtube.com/watch?v=oX3fnQaSYtg October 7th, 2022]
+* [https://www.youtube.com/watch?v=eQPX8nBkvdw September 30th, 2022]
+* [https://www.youtube.com/watch?v=_SGCfWPuNsg September 23rd, 2022] 
+* [https://www.youtube.com/watch?v=KscSFkjNrHo August 26th, 2022]
+* [https://www.youtube.com/watch?v=kBnWEgasnKI August 19th, 2022]
+* [https://www.youtube.com/watch?v=kBnWEgasnKI August 12th, 2022]
+* [https://www.youtube.com/watch?v=clJs-cIexhU August 5th, 2022]
+* [https://www.youtube.com/watch?v=iZAaFMvY-gc July 29th, 2022]
+* [https://www.youtube.com/watch?v=wWtehCCwdF0 July 15th, 2022]
+* [https://www.youtube.com/watch?v=7B2ZGhVcN4M June 24th, 2022] 
+* [https://www.youtube.com/watch?v=MP_36y-Ji_Y June 10th, 2022]
+* [https://www.youtube.com/watch?v=Hw5VCb7g2xU May 6th, 2022]
+* [https://transcripts.gotomeeting.com/#/s/fd568c5cee9ae5bd82ae1873feeeb7f23e147f918dd7e31ff2b8c108ce6abe6e April 22nd, 2022]
+* [https://www.youtube.com/watch?v=p3Xhep90DW4 April 8th, 2022]
+* [https://www.youtube.com/watch?v=shwr97O7hTc February 18th, 2022]
+* [https://www.youtube.com/watch?v=OHPzb5Fr93E February 11th, 2022]
+* [https://www.youtube.com/watch?v=gnBY7MUgpYA February 4th, 2022]
+* [https://www.youtube.com/watch?v=iFbm0kAhyLk January 28th, 2022]
+* [https://www.youtube.com/watch?v=B55zh36OQYI January 21st, 2022]
+* [https://www.youtube.com/watch?v=AXH4isTtfh8 October 8th, 2021]
+* [https://www.youtube.com/watch?v=bx8aaVy1VPk September 17th, 2021]
+* [https://www.youtube.com/watch?v=7pBzZKf7Nds August 20th, 2021]
+* [https://www.youtube.com/watch?v=dku8mIa7Quc August 13th, 2021]
+* [https://www.youtube.com/watch?v=ZupxY_yzHUY July 30th, 2021]
+* [https://www.youtube.com/watch?v=DBfZ4VIlhdI June 25th, 2021]
+* [https://www.youtube.com/watch?v=S9ANhKNFpk0 April 30th, 2021]
+* [https://www.youtube.com/watch?v=52jkPU2UMeM March 26th, 2021]
+* [https://www.youtube.com/watch?v=_Ua1GE7bY34 February 26th, 2021]
+* [https://www.youtube.com/watch?v=cgC3M4t5C6c January 29th, 2021]
+* [https://www.youtube.com/watch?v=gLsfA_uBPQE September 25th, 2020]
+* [https://www.youtube.com/watch?v=jdDykEluzPc August 28th, 2020]
+* [https://www.youtube.com/watch?v=kKpOoNkod4k July 31st, 2020]
+* [https://www.youtube.com/watch?v=R4QnBKAgiZg June 26th, 2020]
+
+== Calendar ==
+* Participate in HW Fault Management sub-project meetings - [https://www.opencompute.org/projects/hardware-fault-management-incubation OCP Hardware Management Calendar]
