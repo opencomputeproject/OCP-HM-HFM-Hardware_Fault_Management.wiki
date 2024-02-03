@@ -41,9 +41,9 @@ Please join HWFM meeting from your computer, tablet or smartphone. https://openc
 
 Participate in the discussion, mailing list:
 * [https://ocp-all.groups.io/g/OCP-HWFaultMgt/]
-* Post: [OCP-HWFaultMgt@OCP-All.groups.io]
-* Subscribe: [OCP-HWFaultMgt+subscribe@OCP-All.groups.io]
-* Unsubscribe: [OCP-HWFaultMgt+unsubscribe@OCP-All.groups.io]
+* Post: [OCP-HWFaultMgt@OCP-All.groups.io]
+* Subscribe: [OCP-HWFaultMgt+subscribe@OCP-All.groups.io]
+* Unsubscribe: [OCP-HWFaultMgt+unsubscribe@OCP-All.groups.io]
 
 === Review and provide Feedback ===
 
@@ -75,22 +75,24 @@ OCP Presentation Template - please contact [mailto:michael@opencompute.org Micha
 
 == Past Meeting Recordings == 
 
-* [https://opencompute-org.zoom.us/rec/share/cqgFugxOuGvo4aOGHSWVNFoSKmfrCVIOglw0NY5TIePKR8Pu2J323WByYBNlm34k.gAy0sAorq-cQiW3j?pwd=qiOy76WL1WKVNaQqme0sactqYsLb5k0i Jan 19, 2024]
-* [https://opencompute-org.zoom.us/rec/share/k__412HosoMdMr2-O96z2CdwvaYDALFc8LNng5_UXfd8C3JP5Ac0bbvSxaohHru_.hLG3163-mZumnQY6?pwd=r5UlqDC8L2dMcP9hprr81Hl16LrCX1qT Jan 12, 2024]
-* [https://opencompute-org.zoom.us/rec/share/xGDc8voOeZSj-rYupys5rp7GbRxKL42UNUwUq4p0nibbDRBuEKeMNaBY1ynsaQM.qDmF5jvrSaXyJSLO?pwd=YN12Q4-VIiIZdJfPjqXyzR--dpuBE4f7 Jan 5, 2024]
-* [https://opencompute-org.zoom.us/rec/share/KXWTcgc3aPBrhV-ppyDB-rHCDNe4CSeTqfiQxYjX5mzhU5MKzw6UXyZe17HhiZmU.PIPYj3xumHtjM4VB?pwd=efYc5TqsKafTFpN-TiomtolkiTW-YvUX Dec 15, 2023]
-* [https://opencompute-org.zoom.us/rec/share/YgTR_Fwmdi-WHjXDwBzWIGfuaesdtHiQ27XBGJZQLMQ00DQZ4kzQ02CKbtXWQ65O.mLHplVuAYq_aFy_b?pwd=mBP4bc1nGycXFM7ivdHHDZgi2oQ9Ge66 Dec 8, 2023]
-* [https://opencompute-org.zoom.us/rec/share/2o5X7PnxGZf0R1JTQL5SxLrj27DeOAb9Lt_PGU7UvUgQcytVAgHEzwvcjN2Tb0JP.7Ko_hPwEBigVTLMC?pwd=6ZECdbN-1nOVtrkgPSbfV_meDdU9cAcu Dec 1, 2023]
-* [https://opencompute-org.zoom.us/rec/share/GNd_LZnPYuZ8OTNtnggUisaErgWMh0VKIVMCvKeQNfcPdmWsiWr3Nr9tAqMChufY.Ck5s1qqzB9SjwpOS?pwd=kZ9iw4Oa0aVOLQL6j3peEt3QhEtF6J_R Nov 17, 2023]
-* [https://opencompute-org.zoom.us/rec/share/5xafLUoClZHwy3mwi4msgDqi1CFZUvpXa7fKuYAo8vwhxgXpaJEfQPAEQClDPsx2.JrFqmAbvoGjzQJlQ?pwd=5G9b0PngRdU4bUpL7KwyHkF877Z6Q-bV Nov 10, 2023]
-* [https://opencompute-org.zoom.us/rec/share/qYW2y-aCPaY8MFiqDEa_4pcjNpKBrL2RIqrj0gbCkBfRnqsXScq4uMgYIQt9FVFB.u76-Ncg0Rnkm3q8G?pwd=1dswpp9Es7qw0SJ-SHbRzEQutBMJIAml Nov 3, 2023]
-* [https://opencompute-org.zoom.us/rec/share/q4_1g_TuMBrDYiZWKxhDGAvYhfqyLN9nnfBBFzxgUIvHqxylYIaYb5sSAVKywRL1.DfdHYOXZ9AawAfTu?pwd=6VuV1M4XJSsFENOyoUnbi4kAwlmhkfVd Oct 27, 2023]
-* [https://opencompute-org.zoom.us/rec/share/fLcRlNuem2lMJwiDZIbYnylZo11QzPvGOV0Ly0EAikP7yI7XxpKg8apAJhzdyFl9.pHghjvolXYg7Lz8X?pwd=4ECiBuu82tOFIMbWBB-zikdygy9Syh0k Oct 6, 2023]
-* [https://opencompute-org.zoom.us/rec/share/v9Fam-pjHvg304wyQHrwTj4mR4TTO_Lxj0CWfsIVSbl_rznsOif2jrOUkwWPj70v.cOd-VGkoBHZfMb54?pwd=LchBSn20c0uTaAh7xqmimW6rZ3TcW_xl Sep 29, 2023]
-* [https://opencompute-org.zoom.us/rec/share/DRSvMqhb-ZipCqYlqHIW1yhdjzqs3J-sGtwcVYojHfTXBjDlmHPnb_wTtY40f2I.5uXP4QwQ7EF2dPlh?pwd=RG5i1DaEcd9g23ZYKLlyYmUetccrfkzg Sep 22, 2023]
-* [https://opencompute-org.zoom.us/rec/share/1YKQwpHmd6XnLU4oWNatOAyz-e9LlMbYKeMj97zKuptj8S1eN7rIx4ofTxrX5E2e.c_GbKz2qFto-pjZw?pwd=amjhs879n3tuSc-Ivc8GuIgTxLvyN9cz Sep 15, 2023]
-* [https://opencompute-org.zoom.us/rec/share/fvVTmGzomtAJPX3-tqZDGb2V7EiPu6JKDwbTsJItqdNIfAN24b_VZt86bPIDb7Kn.rkulHYeP9qgs4IMc?pwd=ACiI8jmHzKiVvUCl0NucMk-lzNwxJA68 Sep 8, 2023]
-* [https://opencompute-org.zoom.us/rec/share/kfc7T2_3x_1n6_3z2eXBTZJD6cy1E8puV24MPf02UdNaQdsXU0sL53PeOvOBevRY.TTCvmgdLaGYgkRD4?pwd=W2zG5tsoLrMylzEBgxPgz5ddr6N8OhjC August 25, 2023]
+* [https://www.youtube.com/watch?v=NucBfOu6e3o February 2, 2024]
+* [https://www.youtube.com/watch?v=6jDYpFEL4VI January 26, 2024]
+* [https://www.youtube.com/watch?v=BTbctox97pE January 19, 2024]
+* [https://www.youtube.com/watch?v=7Mg-m5GeVRI January 12, 2024]
+* [https://www.youtube.com/watch?v=qsmZYG3LUSM January 5, 2024]
+* [https://www.youtube.com/watch?v=JSPJeerFEIs December 15, 2023]
+* [https://www.youtube.com/watch?v=CnTnCIu4HCY December 8, 2023]
+* [https://www.youtube.com/watch?v=qUv7Rz1jRn4 December 1, 2023]
+* [https://www.youtube.com/watch?v=q1TCZFAyTno November 17, 2023]
+* [https://www.youtube.com/watch?v=-RXoASlE1A4 November 10, 2023]
+* [https://www.youtube.com/watch?v=XD7G-qyALCk November 3, 2023]
+* [https://www.youtube.com/watch?v=Vji77sDTQU0 October 27, 2023]
+* [https://www.youtube.com/watch?v=W0xjCe5o3zQ October 6, 2023]
+* [https://www.youtube.com/watch?v=JiiYtgm9P7o September 29, 2023]
+* [https://www.youtube.com/watch?v=g4XtW35Vnlk September 22, 2023]
+* [https://www.youtube.com/watch?v=Br13EaYN_Ac September 15, 2023]
+* [https://www.youtube.com/watch?v=LOyjX0Be-ek September 8, 2023]
+* [https://www.youtube.com/watch?v=h2ZzXGBqkKs August 25, 2023]
 * [https://www.youtube.com/watch?v=Cid1OZOjXks August 18, 2023]
 * [https://www.youtube.com/watch?v=l2LzJSzVyvE August 11, 2023]
 * [https://www.youtube.com/watch?v=l4b9brgBbKo August 4, 2023]
