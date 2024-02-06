@@ -1,4 +1,4 @@
-== Welcome ==
+==Welcome==
 
 :Welcome to the OCP '''Hardware Fault Management''' Sub-project. This is a sub-project of the [https://www.opencompute.org/projects/hardware-management OCP Hardware Management Project]
 
@@ -6,7 +6,7 @@
 
 :'''Disclaimer''': Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
-== Project Overview ==
+==Project Overview==
 
 The Hardware Fault Management subproject’s goal is to address the Large scale data center pain-points in managing hardware faults effectively.
 
@@ -26,43 +26,40 @@ Activities of the sub-project include:
 * Standardizing system behavior under hardware failures (future topic)
 * Provide reference and guidance on system hardware failure management (future topic)
 
-== Sub-Project Leadership ==
 
-* [mailto:ramab@microsoft.com Rama Bhimanadhuni] (Microsoft)
+==Sub-Project Leadership==
+
 * [mailto:yogesh.varma@ocproject.net Yogesh Varma] (Intel)
+* [mailto:ramab@microsoft.com Rama Bhimanadhuni] (Microsoft)
 
-== Get Involved ==
 
-=== Subproject Meets every Friday from 2-3pm PT ===
+==Get Involved==
+
+===Subproject Meets every Friday from 2-3pm PT ===
 
 Please join HWFM meeting from your computer, tablet or smartphone. https://opencompute-org.zoom.us/j/88981755966?pwd=UlN1ZzU3NzV5MU00UjE5Vi8xZUF6Zz09
 
-=== Mailing List ===
+===Mailing List ===
 
-Participate in the discussion, mailing list:
-* [https://ocp-all.groups.io/g/OCP-HWFaultMgt/]
-* Post: [OCP-HWFaultMgt@OCP-All.groups.io]
-* Subscribe: [OCP-HWFaultMgt+subscribe@OCP-All.groups.io]
-* Unsubscribe: [OCP-HWFaultMgt+unsubscribe@OCP-All.groups.io]
+Participate in the discussion, mailing list: OCP-HWFaultMgt@OCP-All.groups.io [https://ocp-all.groups.io/g/OCP-HWFaultMgt/ Mailing List Info]
 
 === Review and provide Feedback ===
 
-* Provide feedback and comments to working documents - [https://drive.google.com/drive/folders/1tOtsUfol8g6DKpWOhKyyT_wdKlaE6XH_?usp=sharing Link to In-progress Documents Folder]
+:Provide feedback and comments to working documents - [https://drive.google.com/drive/folders/1v8YeM5IzsimfF41wLGbgtlMRpAkvnmih?usp=drive_link Link to In-progress Documents Folder]
 
-== Links to Documents ==
+==Links to Documents==
 
-=== [https://drive.google.com/drive/folders/1tOtsUfol8g6DKpWOhKyyT_wdKlaE6XH_?usp=sharing Work_in_Progress_Documents Folder]: ===
-
-* Running list of pain-points related to HW fault handling: [https://drive.google.com/file/d/1zrML07aKGBALBFzClBaM3pZMRZ_K-65r/view?usp=sharing OCP-PainpointList]
-* Hardware fault management solution best practices to address the above pain-points: [https://drive.google.com/file/d/1SquZ9DS-BtJ7PnPfth1JtbvMUagNeozF/view?usp=sharing OCP-BestPractice]
-* Hardware Error reporting format Standardization: [https://docs.google.com/document/d/1JuxxsrUb5K4JkTxOLTk04fHF1IX_Lauy/edit HW error reporting format]
+* Running list of pain-points related to HW fault handling: [https://docs.google.com/spreadsheets/d/1nzdnMg8gscislCjhBLmxmeHe0hn6TuTW/edit?usp=drive_link&ouid=115156426268187383009&rtpof=true&sd=true OCP-PainpointList]
+* Hardware fault management solution best practices to address the above pain-points: [https://docs.google.com/document/d/1YBkEOoTbjN3Hi1oZtMTdd1ci6QNnyfdu/edit?usp=drive_link&ouid=115156426268187383009&rtpof=true&sd=true OCP-BestPractice]
+* Hardware Error reporting format Standardization: [https://docs.google.com/document/d/1U0XczXmP1oXs_EaSb5sM5x-uH4tGwXIs/edit?usp=drive_link&ouid=115156426268187383009&rtpof=true&sd=true HW error reporting format] V0.51
 * Hardware error classification: [https://docs.google.com/document/d/1xQzeYlesh6SV57EA_yxKI30w8H-6Je7B/edit HW Error Classification]
-* OCP Fault Management Infrastructure Proposal : [https://drive.google.com/file/d/1A9Qc7hB3THw0wiEK_dbXYj85_NOJWrb5/view?usp=sharing OCP Fault Management Infrastructure Proposal]
+* OCP Fault Management Infrastructure Proposal : [https://drive.google.com/file/d/1Mw-_lwaDOUGAjM8bYXG8F90kN-HIiVZw/view?usp=drive_link OCP Fault Management Infrastructure Proposal]
 
-* [https://drive.google.com/drive/folders/1Lw7IuM0HHD7F_xAUBZ33GuK0PHW2wMeG?usp=sharing Completed Versions of WIP Documents Folder]
-* [https://drive.google.com/drive/folders/1RLewtetXMHJTPyYCFvoECftaPX0-v-q7?usp=sharing  Published Documents Folder]
+====[https://drive.google.com/drive/folders/1iqAri9GavhvIk5CnYooOSLXyChYCCbSw?usp=drive_link Completed Versions of WIP Documents Folder]====
 
-=== Presentations & Other Documents ===
+====[https://drive.google.com/drive/folders/1qCbGP8PBp0U5MTPd4g5k0ggPinlPQn4o?usp=drive_link  Published Documents Folder]====
+
+===Presentations & Other Documents===
 
 OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
 
@@ -71,28 +68,28 @@ OCP Presentation Template - please contact [mailto:michael@opencompute.org Micha
 # OCP2020 Global Virtual Summit presentation: [https://onlinexperiences.com/Launch/Event.htm?ShowKey=86206&DisplayItem=E369254 Overview of HW Fault Management Sub-project]
 # OCP2019 Regional Summit: [https://www.youtube.com/watch?v=jBwIBD6izBs Platform Hardware Error Handling Requirements for Large Scale Data Center]
 # OCP2019 Global Summit: [http://www.youtube.com/watch?v=hSHiN4XEJxc Minimizing the performance penalty associated with SMM based hardware error handling solution]
-# DMTF/Redfish Hardware Error Reporting Standardization Proposal : [https://docs.google.com/presentation/d/1QTWlN1xTJ2sPFMkizPF_P3PNDxqj1Smm/edit?usp=sharing&ouid=105588765119189812335&rtpof=true&sd=true Hardware Error Reporting Standardization for cloud-scale and Edge Infrastructure presented at OCP2021]
+# DMTF/Redfish Hardware Error Reporting Standardization Proposal : [https://docs.google.com/presentation/d/1MAtYV4JY3Rh_OQU7qBhtyBbdQzoXPjXB/edit?usp=drive_link&ouid=115156426268187383009&rtpof=true&sd=true Hardware Error Reporting Standardization for cloud-scale and Edge Infrastructure presented at OCP2021]
 
-== Past Meeting Recordings == 
+==Past Meeting Recordings== 
 
-* [https://www.youtube.com/watch?v=NucBfOu6e3o February 2, 2024]
-* [https://www.youtube.com/watch?v=6jDYpFEL4VI January 26, 2024]
-* [https://www.youtube.com/watch?v=BTbctox97pE January 19, 2024]
-* [https://www.youtube.com/watch?v=7Mg-m5GeVRI January 12, 2024]
-* [https://www.youtube.com/watch?v=qsmZYG3LUSM January 5, 2024]
-* [https://www.youtube.com/watch?v=JSPJeerFEIs December 15, 2023]
-* [https://www.youtube.com/watch?v=CnTnCIu4HCY December 8, 2023]
-* [https://www.youtube.com/watch?v=qUv7Rz1jRn4 December 1, 2023]
-* [https://www.youtube.com/watch?v=q1TCZFAyTno November 17, 2023]
-* [https://www.youtube.com/watch?v=-RXoASlE1A4 November 10, 2023]
-* [https://www.youtube.com/watch?v=XD7G-qyALCk November 3, 2023]
-* [https://www.youtube.com/watch?v=Vji77sDTQU0 October 27, 2023]
-* [https://www.youtube.com/watch?v=W0xjCe5o3zQ October 6, 2023]
-* [https://www.youtube.com/watch?v=JiiYtgm9P7o September 29, 2023]
-* [https://www.youtube.com/watch?v=g4XtW35Vnlk September 22, 2023]
-* [https://www.youtube.com/watch?v=Br13EaYN_Ac September 15, 2023]
-* [https://www.youtube.com/watch?v=LOyjX0Be-ek September 8, 2023]
-* [https://www.youtube.com/watch?v=h2ZzXGBqkKs August 25, 2023]
+* [https://www.youtube.com/watch?v=NucBfOu6e3o Feb 2, 2024]
+* [https://www.youtube.com/watch?v=6jDYpFEL4VI Jan 26, 2024]
+* [https://www.youtube.com/watch?v=BTbctox97pE Jan 19, 2024]
+* [https://www.youtube.com/watch?v=7Mg-m5GeVRI Jan 12, 2024]
+* [https://www.youtube.com/watch?v=qsmZYG3LUSM Jan 5, 2024]
+* [https://www.youtube.com/watch?v=JSPJeerFEIs Dec 15, 2023]
+* [https://www.youtube.com/watch?v=CnTnCIu4HCY Dec 8, 2023]
+* [https://www.youtube.com/watch?v=qUv7Rz1jRn4 Dec 1, 2023]
+* [https://www.youtube.com/watch?v=q1TCZFAyTno Nov 17, 2023]
+* [https://www.youtube.com/watch?v=-RXoASlE1A4 Nov 10, 2023]
+* [https://www.youtube.com/watch?v=XD7G-qyALCk Nov 3, 2023]
+* [https://www.youtube.com/watch?v=Vji77sDTQU0 Oct 27, 2023]
+* [https://www.youtube.com/watch?v=W0xjCe5o3zQ Oct 6, 2023]
+* [https://www.youtube.com/watch?v=JiiYtgm9P7o Sep 29, 2023]
+* [https://www.youtube.com/watch?v=g4XtW35Vnlk Sep 22, 2023]
+* [https://www.youtube.com/watch?v=Br13EaYN_Ac Sep 15, 2023]
+* [https://www.youtube.com/watch?v=LOyjX0Be-ek Sep 8, 2023]
+* [https://www.youtube.com/watch?v=h2ZzXGBqkKs Aug 25, 2023]
 * [https://www.youtube.com/watch?v=Cid1OZOjXks August 18, 2023]
 * [https://www.youtube.com/watch?v=l2LzJSzVyvE August 11, 2023]
 * [https://www.youtube.com/watch?v=l4b9brgBbKo August 4, 2023]
@@ -132,7 +129,7 @@ OCP Presentation Template - please contact [mailto:michael@opencompute.org Micha
 * [https://www.youtube.com/watch?v=7B2ZGhVcN4M June 24th, 2022] 
 * [https://www.youtube.com/watch?v=MP_36y-Ji_Y June 10th, 2022]
 * [https://www.youtube.com/watch?v=Hw5VCb7g2xU May 6th, 2022]
-* [https://transcripts.gotomeeting.com/#/s/fd568c5cee9ae5bd82ae1873feeeb7f23e147f918dd7e31ff2b8c108ce6abe6e April 22nd, 2022]
+* April 22nd, 2022 - No Recording
 * [https://www.youtube.com/watch?v=p3Xhep90DW4 April 8th, 2022]
 * [https://www.youtube.com/watch?v=shwr97O7hTc February 18th, 2022]
 * [https://www.youtube.com/watch?v=OHPzb5Fr93E February 11th, 2022]
@@ -155,4 +152,5 @@ OCP Presentation Template - please contact [mailto:michael@opencompute.org Micha
 * [https://www.youtube.com/watch?v=R4QnBKAgiZg June 26th, 2020]
 
 == Calendar ==
-* Participate in HW Fault Management sub-project meetings - [https://www.opencompute.org/projects/hardware-fault-management-incubation OCP Hardware Management Calendar]
+
+:Participate in HW Fault Management sub-project meetings - [https://ocp-all.groups.io/g/OCP-HWFaultMgt/calendar OCP Hardware Management Calendar]
