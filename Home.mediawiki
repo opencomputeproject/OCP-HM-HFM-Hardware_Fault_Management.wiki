@@ -45,26 +45,21 @@ Participate in the discussion, mailing list: OCP-HWFaultMgt@OCP-All.groups.io [h
 
 === Review and provide Feedback ===
 
-:Provide feedback and comments to working documents - [https://drive.google.com/drive/folders/1v8YeM5IzsimfF41wLGbgtlMRpAkvnmih?usp=drive_link Link to In-progress Documents Folder]
+:Provide feedback and comments to working documents - [https://drive.google.com/drive/folders/1v8YeM5IzsimfF41wLGbgtlMRpAkvnmih Link to Work-in-progress Documents Folder]
 
-==Links to Documents==
+==Links to OCP HWFM Shared Drive==
 
-* Running list of pain-points related to HW fault handling: [https://docs.google.com/spreadsheets/d/1nzdnMg8gscislCjhBLmxmeHe0hn6TuTW/edit?usp=drive_link&ouid=115156426268187383009&rtpof=true&sd=true OCP-PainpointList]
-* Hardware fault management solution best practices to address the above pain-points: [https://docs.google.com/document/d/1YBkEOoTbjN3Hi1oZtMTdd1ci6QNnyfdu/edit?usp=drive_link&ouid=115156426268187383009&rtpof=true&sd=true OCP-BestPractice]
-* Hardware Error reporting format Standardization: [https://docs.google.com/document/d/1U0XczXmP1oXs_EaSb5sM5x-uH4tGwXIs/edit?usp=drive_link&ouid=115156426268187383009&rtpof=true&sd=true HW error reporting format] V0.51
-* Hardware error classification: [https://docs.google.com/document/d/1xQzeYlesh6SV57EA_yxKI30w8H-6Je7B/edit HW Error Classification]
-* OCP Fault Management Infrastructure Proposal : [https://drive.google.com/file/d/1Mw-_lwaDOUGAjM8bYXG8F90kN-HIiVZw/view?usp=drive_link OCP Fault Management Infrastructure Proposal]
-
-====[https://drive.google.com/drive/folders/1iqAri9GavhvIk5CnYooOSLXyChYCCbSw?usp=drive_link Completed Versions of WIP Documents Folder]====
-
-====[https://drive.google.com/drive/folders/1qCbGP8PBp0U5MTPd4g5k0ggPinlPQn4o?usp=drive_link  Published Documents Folder]====
+====[https://drive.google.com/drive/folders/0AAALnekOYcjbUk9PVA  WIP Documents at HWFM Shared Drive]====
 
 ===Presentations & Other Documents===
 
 OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
 
+# OCP2023 Global Summit: [https://www.youtube.com/watch?v=udXpp_asrjE&list=PLAG-eekRQBSiXzFSMniAudikWrifOSdV4&index=10 HWFM Infrastructure Framework Requirements Presentation] 
+# OCP2023 Global Summit: [https://www.youtube.com/watch?v=s7ExXUcooKY&list=PLAG-eekRQBShiPHyTkmsO_VbkHtmsmnba&index=2 OCP HW Fault Management Sub-project Update]
+# OCP2022 Global Summit: [https://www.youtube.com/watch?v=jEvouF0Rdy0&list=PLAG-eekRQBSiXzFSMniAudikWrifOSdV4&index=8  OCP HW Fault Management Sub-project Talk]
 # OCP2021 Global Summit: [https://www.youtube.com/watch?v=15yhpo2r7u8 OCP HW Fault Management Sub-project Status Update]
-# OCP2020 Tech Week - Lighting Talk: [https://2020ocptechweek.fnvirtual.app/a/event/863 OCP HW Fault Management Sub-project Update]
+# OCP2020 Tech Week Lighting Talk: (FF 2 Hr) [https://www.youtube.com/watch?v=KZ1NOtj9s5E OCP HW Fault Management Sub-project Update - HWFM, FMFM, RAS API]
 # OCP2020 Global Virtual Summit presentation: [https://onlinexperiences.com/Launch/Event.htm?ShowKey=86206&DisplayItem=E369254 Overview of HW Fault Management Sub-project]
 # OCP2019 Regional Summit: [https://www.youtube.com/watch?v=jBwIBD6izBs Platform Hardware Error Handling Requirements for Large Scale Data Center]
 # OCP2019 Global Summit: [http://www.youtube.com/watch?v=hSHiN4XEJxc Minimizing the performance penalty associated with SMM based hardware error handling solution]
@@ -72,6 +67,21 @@ OCP Presentation Template - please contact [mailto:michael@opencompute.org Micha
 
 ==Past Meeting Recordings== 
 
+* [https://www.youtube.com/watch?v=joHy5hWefSA Jul 12, 2024]
+* [https://www.youtube.com/watch?v=Um2siMZZK0A Jun 28, 2024]
+* [https://www.youtube.com/watch?v=rOFkHd3QWQ4 May 31, 2024]
+* [https://www.youtube.com/watch?v=WBrYcj9XXyg May 17, 2024]
+* [https://www.youtube.com/watch?v=1eintIMkVP8 May 03, 2024]
+* [https://www.youtube.com/watch?v=9u__yyj6TzY Apr 26, 2024]
+* [https://www.youtube.com/watch?v=I8dkFoGjKYQ Apr 19, 2024]
+* [https://www.youtube.com/watch?v=-8lJfu9j5pc Apr 12, 2024]
+* [https://www.youtube.com/watch?v=mUaXRPyMQ2M Apr 05, 2024]
+* [https://www.youtube.com/watch?v=oG2qGAhAYqY Mar 22, 2024]
+* [https://www.youtube.com/watch?v=2qHJOsSI8Rg Mar 15, 2024]
+* [https://www.youtube.com/watch?v=0TlZnrvm_hY Mar 08, 2024]
+* [https://www.youtube.com/watch?v=UgDVxVDCfEs Mar 01, 2024]
+* [https://www.youtube.com/watch?v=sAIrC9Gp8r0 Feb 23, 2024]
+* [https://www.youtube.com/watch?v=QcGBiHHM-ew Feb 16, 2024]
 * [https://www.youtube.com/watch?v=EmmZJAP39XM Feb 9, 2024]
 * [https://www.youtube.com/watch?v=NucBfOu6e3o Feb 2, 2024]
 * [https://www.youtube.com/watch?v=6jDYpFEL4VI Jan 26, 2024]
