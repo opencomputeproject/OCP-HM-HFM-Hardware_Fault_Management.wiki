@@ -45,7 +45,7 @@ Participate in the discussion, mailing list: OCP-HWFaultMgt@OCP-All.groups.io [h
 
 === Review and provide Feedback ===
 
-:Provide feedback and comments to working documents - [https://drive.google.com/drive/folders/1v8YeM5IzsimfF41wLGbgtlMRpAkvnmih Link to Work-in-progress Documents Folder]
+:Provide feedback and comments to working documents - [https://drive.google.com/drive/folders/1v8YeM5IzsimfF41wLGbgtlMRpAkvnmih?usp=drive_link Link to Work-in-progress Documents Folder]
 
 ==Links to OCP HWFM Shared Drive==
 
@@ -66,7 +66,8 @@ OCP Presentation Template - please contact [mailto:michael@opencompute.org Micha
 # DMTF/Redfish Hardware Error Reporting Standardization Proposal : [https://docs.google.com/presentation/d/1MAtYV4JY3Rh_OQU7qBhtyBbdQzoXPjXB/edit?usp=drive_link&ouid=115156426268187383009&rtpof=true&sd=true Hardware Error Reporting Standardization for cloud-scale and Edge Infrastructure presented at OCP2021]
 
 ==Past Meeting Recordings== 
-
+* [https://www.youtube.com/watch?v=hfqQ3TB3p0k Jul 26, 2024]
+* [https://www.youtube.com/watch?v=cZfNIKQErq8 Jul 19, 2024]
 * [https://www.youtube.com/watch?v=joHy5hWefSA Jul 12, 2024]
 * [https://www.youtube.com/watch?v=Um2siMZZK0A Jun 28, 2024]
 * [https://www.youtube.com/watch?v=rOFkHd3QWQ4 May 31, 2024]
